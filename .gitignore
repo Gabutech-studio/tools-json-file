@@ -1,0 +1,11 @@
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+*.apk
+*.aab
+
+# Original icon source
+/file_00000000b29c921191c792c4128aa30c.png
